@@ -185,8 +185,8 @@
         "agents/skills/sync-unique-positions",
         "agents/skills/trace-analysis",
         "agents/skills/translation-screenshots",
-        "agents/skills/vuln-report-check",
-        "agents/skills/webui-lit-migration"
+        "agents/skills/update-web-vitals-changelog",
+        "agents/skills/vuln-report-check"
       ]
     },
     "agents/testing": {

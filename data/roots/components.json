@@ -1,3 +1,5621 @@
 {
-  "graphs": {}
+  "graphs": {
+    "components": {
+      "graph": {
+        "nodes": [],
+        "links": [],
+        "leafNodes": []
+      },
+      "subDirs": [
+        "components/access_code_cast",
+        "components/accessibility",
+        "components/account_id",
+        "components/account_manager_core",
+        "components/account_settings",
+        "components/activity_reporter",
+        "components/actor",
+        "components/affiliations",
+        "components/allocation_recorder",
+        "components/android_autofill",
+        "components/android_system_error_page",
+        "components/android_system_error_page_strings_grdp",
+        "components/apdu",
+        "components/app_constants",
+        "components/app_icon_loader",
+        "components/app_launch_prefetch",
+        "components/app_restore",
+        "components/application_locale_storage",
+        "components/apps",
+        "components/arc_strings_grdp",
+        "components/autofill",
+        "components/autofill_payments_strings_grdp",
+        "components/autofill_strings_grdp",
+        "components/back_forward_cache",
+        "components/background_fetch",
+        "components/background_sync",
+        "components/background_task_scheduler",
+        "components/base32",
+        "components/bidi_mapper",
+        "components/blocked_content",
+        "components/blocklist",
+        "components/bookmark_bar_strings_grdp",
+        "components/bookmark_component_strings_grdp",
+        "components/bookmarks",
+        "components/breadcrumbs",
+        "components/browser_actuator",
+        "components/browser_apis",
+        "components/browser_sync",
+        "components/browser_ui",
+        "components/browsing_data",
+        "components/browsing_data_strings_grdp",
+        "components/cached_flags",
+        "components/captive_portal",
+        "components/capture_mode",
+        "components/cast",
+        "components/cast_receiver",
+        "components/cast_streaming",
+        "components/cbor",
+        "components/cdm",
+        "components/certificate_matching",
+        "components/certificate_model",
+        "components/certificate_transparency",
+        "components/chromeos_camera",
+        "components/client_hints",
+        "components/client_update_protocol",
+        "components/cloud_devices",
+        "components/collaboration",
+        "components/collaboration_strings_grdp",
+        "components/color",
+        "components/commerce",
+        "components/commerce_strings_grdp",
+        "components/component_updater",
+        "components/components_chromium_strings_grd",
+        "components/components_google_chrome_strings_grd",
+        "components/components_settings_strings_grdp",
+        "components/components_strings_grd",
+        "components/compose",
+        "components/compose_strings_grdp",
+        "components/compression",
+        "components/consent_auditor",
+        "components/constrained_window",
+        "components/content_capture",
+        "components/content_extraction",
+        "components/content_relationship_verification",
+        "components/content_settings",
+        "components/contextual_cueing",
+        "components/contextual_cueing_strings_grdp",
+        "components/contextual_search",
+        "components/contextual_tasks",
+        "components/contextual_tasks_strings_grdp",
+        "components/continuous_search",
+        "components/cookie_config",
+        "components/country_codes",
+        "components/crash",
+        "components/crash_strings_grdp",
+        "components/credential_management",
+        "components/critical_actions",
+        "components/cronet",
+        "components/cross_device",
+        "components/crx_file",
+        "components/custom_handlers",
+        "components/data_sharing",
+        "components/database_utils",
+        "components/dbus",
+        "components/desks_storage",
+        "components/desktop_to_mobile_promos",
+        "components/device_event_log",
+        "components/device_reauth",
+        "components/device_signals",
+        "components/devtools",
+        "components/digital_goods",
+        "components/discardable_memory",
+        "components/domain_reliability",
+        "components/download",
+        "components/drive",
+        "components/embedder_support",
+        "components/encrypted_messages",
+        "components/endpoint_fetcher",
+        "components/enterprise",
+        "components/enterprise_strings_grdp",
+        "components/error_page",
+        "components/error_page_strings_grdp",
+        "components/exo",
+        "components/external_intents",
+        "components/external_intents_strings_grdp",
+        "components/externalauth",
+        "components/eye_dropper",
+        "components/facilitated_payments",
+        "components/facilitated_payments_strings_grdp",
+        "components/favicon",
+        "components/favicon_base",
+        "components/fcm",
+        "components/feature_engagement",
+        "components/feed",
+        "components/feedback",
+        "components/file_access",
+        "components/filename_generation",
+        "components/finch_object_sanitizer",
+        "components/find_in_page",
+        "components/find_in_page_strings_grdp",
+        "components/flags_strings_grdp",
+        "components/fuchsia_component_support",
+        "components/fuchsia_legacymetrics",
+        "components/fullscreen_control",
+        "components/fullscreen_control_strings_grdp",
+        "components/gapis",
+        "components/gcm_driver",
+        "components/glic",
+        "components/global_media_controls",
+        "components/global_media_controls_strings_grdp",
+        "components/google",
+        "components/guest_contents",
+        "components/guest_os",
+        "components/guest_view",
+        "components/gwp_asan",
+        "components/handoff",
+        "components/headless",
+        "components/heap_profiling",
+        "components/heavy_ad_intervention",
+        "components/heavy_ad_intervention_strings_grdp",
+        "components/history",
+        "components/history_clusters",
+        "components/history_clusters_strings_grdp",
+        "components/history_strings_grdp",
+        "components/image_fetcher",
+        "components/infobars",
+        "components/input",
+        "components/installedapp",
+        "components/invalidation",
+        "components/javascript_dialogs",
+        "components/javascript_dialogs_strings_grdp",
+        "components/js_injection",
+        "components/keep_alive_registry",
+        "components/keyed_service",
+        "components/language",
+        "components/language_detection",
+        "components/lens",
+        "components/leveldb_proto",
+        "components/link_header_util",
+        "components/live_caption",
+        "components/live_caption_strings_grdp",
+        "components/local_state",
+        "components/location",
+        "components/login",
+        "components/login_detection",
+        "components/lookalikes",
+        "components/management",
+        "components/management_strings_grdp",
+        "components/manta",
+        "components/media_control",
+        "components/media_device_salt",
+        "components/media_effects",
+        "components/media_gallery_util",
+        "components/media_message_center",
+        "components/media_message_center_strings_grdp",
+        "components/media_router",
+        "components/memory_pressure",
+        "components/memory_system",
+        "components/messages",
+        "components/metal_util",
+        "components/metrics",
+        "components/metrics_services_manager",
+        "components/minidump_uploader",
+        "components/mirroring",
+        "components/module_installer",
+        "components/multistep_filter",
+        "components/named_mojo_ipc_server",
+        "components/named_system_lock",
+        "components/navigation_interception",
+        "components/navigation_metrics",
+        "components/net_log",
+        "components/neterror",
+        "components/network_hints",
+        "components/network_session_configurator",
+        "components/network_time",
+        "components/new_or_sad_tab_strings_grdp",
+        "components/no_state_prefetch",
+        "components/notebooks",
+        "components/ntp_tiles",
+        "components/offline_items_collection",
+        "components/offline_pages",
+        "components/omnibox",
+        "components/omnibox_pedal_ui_strings_grdp",
+        "components/omnibox_strings_grdp",
+        "components/on_device_ai",
+        "components/on_device_translation",
+        "components/on_load_script_injector",
+        "components/onc",
+        "components/one_time_tokens",
+        "components/open_from_clipboard",
+        "components/openscreen_platform",
+        "components/optimization_guide",
+        "components/origin_gating",
+        "components/origin_matcher",
+        "components/origin_trials",
+        "components/os_crypt",
+        "components/ownership",
+        "components/page_content_annotations",
+        "components/page_image_service",
+        "components/page_info",
+        "components/page_info_strings_grdp",
+        "components/page_load_metrics",
+        "components/paint_preview",
+        "components/passage_embeddings",
+        "components/password_manager",
+        "components/password_manager_strings_grdp",
+        "components/payments",
+        "components/payments_strings_grdp",
+        "components/pdf",
+        "components/pdf_strings_grdp",
+        "components/performance_manager",
+        "components/permissions",
+        "components/permissions_strings_grdp",
+        "components/persistent_cache",
+        "components/personal_context",
+        "components/personal_context_strings_grdp",
+        "components/plugins",
+        "components/policy",
+        "components/policy_strings_grdp",
+        "components/power_bookmarks",
+        "components/power_metrics",
+        "components/power_monitor",
+        "components/pref_registry",
+        "components/prefs",
+        "components/previous_session_info",
+        "components/print_media_strings_grdp",
+        "components/printing",
+        "components/printing_component_strings_grdp",
+        "components/privacy_sandbox",
+        "components/privacy_sandbox_chrome_strings_grdp",
+        "components/privacy_sandbox_strings_grd",
+        "components/private_ai",
+        "components/private_insights",
+        "components/private_verification_tokens",
+        "components/profile_metrics",
+        "components/proto_extras",
+        "components/protocol_handler_strings_grdp",
+        "components/proxy_config",
+        "components/push_messaging",
+        "components/push_notification",
+        "components/pwg_encoder",
+        "components/qr_code_generator",
+        "components/query_parser",
+        "components/quirks",
+        "components/reading_list",
+        "components/regional_capabilities",
+        "components/remote_cocoa",
+        "components/renderer_context_menu",
+        "components/reporting",
+        "components/reset_password_strings_grdp",
+        "components/resources",
+        "components/rlz",
+        "components/robolectric",
+        "components/safe_browsing",
+        "components/safe_search_api",
+        "components/safety_check",
+        "components/sampling_profiler",
+        "components/saved_tab_groups",
+        "components/saved_tab_groups_strings_grdp",
+        "components/schema_org",
+        "components/search",
+        "components/search_engine_choice_strings_grdp",
+        "components/search_engines",
+        "components/search_provider_logos",
+        "components/security_interstitials",
+        "components/security_interstitials_strings_grdp",
+        "components/security_state",
+        "components/segmentation_platform",
+        "components/send_tab_to_self",
+        "components/send_tab_to_self_strings_grdp",
+        "components/sensitive_content",
+        "components/server_certificate_database",
+        "components/services",
+        "components/session_manager",
+        "components/session_proto_db",
+        "components/sessions",
+        "components/shared_highlighting",
+        "components/sharing_message",
+        "components/signin",
+        "components/site_engagement",
+        "components/site_isolation",
+        "components/site_settings_strings_grdp",
+        "components/site_token_provider",
+        "components/skills",
+        "components/smart_tab_sharing_grdp",
+        "components/soda",
+        "components/speech",
+        "components/spellcheck",
+        "components/split_tabs",
+        "components/sqlite_encrypted_vfs",
+        "components/sqlite_migration_vfs",
+        "components/sqlite_proto",
+        "components/sqlite_vfs",
+        "components/ssl_errors",
+        "components/ssl_errors_strings_grdp",
+        "components/stability_report",
+        "components/startup_metric_utils",
+        "components/storage_monitor",
+        "components/stream_transport",
+        "components/streaming_client",
+        "components/strictmode",
+        "components/strike_database",
+        "components/strings",
+        "components/stylus_handwriting",
+        "components/subresource_filter",
+        "components/subresource_filter_strings_grdp",
+        "components/subscription_eligibility",
+        "components/supervised_user",
+        "components/supervised_user_strings_grdp",
+        "components/surface_embed",
+        "components/sync",
+        "components/sync_bookmarks",
+        "components/sync_device_info",
+        "components/sync_preferences",
+        "components/sync_sessions",
+        "components/sync_tab_context",
+        "components/sync_ui_strings_grdp",
+        "components/sync_user_events",
+        "components/system_cpu",
+        "components/system_media_controls",
+        "components/tab_groups",
+        "components/tab_groups_strings_grdp",
+        "components/tab_resume_strings_grdp",
+        "components/tabs",
+        "components/task_manager",
+        "components/task_manager_strings_grdp",
+        "components/test",
+        "components/themes",
+        "components/thin_webview",
+        "components/touch_to_search",
+        "components/tracing",
+        "components/translate",
+        "components/translate_strings_grdp",
+        "components/trusted_vault",
+        "components/ttc",
+        "components/ui_devtools",
+        "components/ui_metrics",
+        "components/ukm",
+        "components/undo",
+        "components/undo_strings_grdp",
+        "components/unexportable_keys",
+        "components/unified_consent",
+        "components/universal_optout",
+        "components/update_client",
+        "components/upload_list",
+        "components/url_deduplication",
+        "components/url_formatter",
+        "components/url_matcher",
+        "components/url_pattern",
+        "components/url_pattern_index",
+        "components/url_rewrite",
+        "components/user_data_importer",
+        "components/user_data_importer_strings_grdp",
+        "components/user_education",
+        "components/user_education_strings_grdp",
+        "components/user_manager",
+        "components/user_prefs",
+        "components/value_store",
+        "components/variations",
+        "components/vector_icons",
+        "components/version_info",
+        "components/version_ui_strings_grdp",
+        "components/video_texture_publisher",
+        "components/visibility_timer",
+        "components/visited_url_ranking",
+        "components/visitedlink",
+        "components/viz",
+        "components/vrp_flags",
+        "components/wallet",
+        "components/wallet_strings_grdp",
+        "components/web_app_resources",
+        "components/web_cache",
+        "components/web_distiller",
+        "components/web_distiller_strings_grdp",
+        "components/web_modal",
+        "components/web_package",
+        "components/web_resource",
+        "components/webapk",
+        "components/webapps",
+        "components/webauthn",
+        "components/webcrypto",
+        "components/webdata",
+        "components/webdata_services",
+        "components/webid",
+        "components/webrtc",
+        "components/webrtc_logging",
+        "components/webui",
+        "components/webxr",
+        "components/webxr_strings_grdp",
+        "components/wifi",
+        "components/winhttp",
+        "components/zoom",
+        "components/zucchini"
+      ]
+    },
+    "components/access_code_cast": {
+      "graph": {
+        "nodes": [],
+        "links": [],
+        "leafNodes": []
+      },
+      "subDirs": [
+        "components/access_code_cast/common"
+      ]
+    },
+    "components/accessibility": {
+      "graph": {
+        "nodes": [],
+        "links": [],
+        "leafNodes": []
+      },
+      "subDirs": [
+        "components/accessibility/android",
+        "components/accessibility/main_content_extraction",
+        "components/accessibility/ocr",
+        "components/accessibility/penguin",
+        "components/accessibility/screen_ai"
+      ]
+    },
+    "components/account_id": {
+      "graph": {
+        "nodes": [
+          {
+            "id": "account_id.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/account_id/account_id.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "account_id.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/account_id/account_id.h",
+            "inDegree": 2
+          },
+          {
+            "id": "account_id_literal.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/account_id/account_id_literal.h",
+            "inDegree": 0
+          },
+          {
+            "id": "functional",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "functional",
+            "inDegree": 2
+          },
+          {
+            "id": "memory",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "memory",
+            "inDegree": 1
+          },
+          {
+            "id": "optional",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "optional",
+            "inDegree": 2
+          },
+          {
+            "id": "string",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "string",
+            "inDegree": 2
+          },
+          {
+            "id": "string_view",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "string_view",
+            "inDegree": 3
+          },
+          {
+            "id": "check.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/check.h",
+            "inDegree": 1
+          },
+          {
+            "id": "json_reader.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/json/json_reader.h",
+            "inDegree": 1
+          },
+          {
+            "id": "json_writer.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/json/json_writer.h",
+            "inDegree": 1
+          },
+          {
+            "id": "logging.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/logging.h",
+            "inDegree": 1
+          },
+          {
+            "id": "no_destructor.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/no_destructor.h",
+            "inDegree": 1
+          },
+          {
+            "id": "notimplemented.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/notimplemented.h",
+            "inDegree": 1
+          },
+          {
+            "id": "notreached.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/notreached.h",
+            "inDegree": 1
+          },
+          {
+            "id": "string_util.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/strings/string_util.h",
+            "inDegree": 1
+          },
+          {
+            "id": "values.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/values.h",
+            "inDegree": 1
+          },
+          {
+            "id": "gaia_auth_util.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "google_apis/gaia/gaia_auth_util.h",
+            "inDegree": 1
+          },
+          {
+            "id": "gaia_id.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "google_apis/gaia/gaia_id.h",
+            "inDegree": 3
+          },
+          {
+            "id": "stddef.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "stddef.h",
+            "inDegree": 1
+          },
+          {
+            "id": "ostream",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "ostream",
+            "inDegree": 1
+          },
+          {
+            "id": "component_export.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/component_export.h",
+            "inDegree": 1
+          }
+        ],
+        "links": [
+          {
+            "source": "account_id.cc",
+            "target": "account_id.h"
+          },
+          {
+            "source": "account_id.cc",
+            "target": "functional"
+          },
+          {
+            "source": "account_id.cc",
+            "target": "memory"
+          },
+          {
+            "source": "account_id.cc",
+            "target": "optional"
+          },
+          {
+            "source": "account_id.cc",
+            "target": "string"
+          },
+          {
+            "source": "account_id.cc",
+            "target": "string_view"
+          },
+          {
+            "source": "account_id.cc",
+            "target": "check.h"
+          },
+          {
+            "source": "account_id.cc",
+            "target": "json_reader.h"
+          },
+          {
+            "source": "account_id.cc",
+            "target": "json_writer.h"
+          },
+          {
+            "source": "account_id.cc",
+            "target": "logging.h"
+          },
+          {
+            "source": "account_id.cc",
+            "target": "no_destructor.h"
+          },
+          {
+            "source": "account_id.cc",
+            "target": "notimplemented.h"
+          },
+          {
+            "source": "account_id.cc",
+            "target": "notreached.h"
+          },
+          {
+            "source": "account_id.cc",
+            "target": "string_util.h"
+          },
+          {
+            "source": "account_id.cc",
+            "target": "values.h"
+          },
+          {
+            "source": "account_id.cc",
+            "target": "gaia_auth_util.h"
+          },
+          {
+            "source": "account_id.cc",
+            "target": "gaia_id.h"
+          },
+          {
+            "source": "account_id.h",
+            "target": "stddef.h"
+          },
+          {
+            "source": "account_id.h",
+            "target": "functional"
+          },
+          {
+            "source": "account_id.h",
+            "target": "optional"
+          },
+          {
+            "source": "account_id.h",
+            "target": "ostream"
+          },
+          {
+            "source": "account_id.h",
+            "target": "string"
+          },
+          {
+            "source": "account_id.h",
+            "target": "string_view"
+          },
+          {
+            "source": "account_id.h",
+            "target": "component_export.h"
+          },
+          {
+            "source": "account_id.h",
+            "target": "gaia_id.h"
+          },
+          {
+            "source": "account_id_literal.h",
+            "target": "string_view"
+          },
+          {
+            "source": "account_id_literal.h",
+            "target": "account_id.h"
+          },
+          {
+            "source": "account_id_literal.h",
+            "target": "gaia_id.h"
+          }
+        ],
+        "leafNodes": [
+          "account_id.cc",
+          "account_id_literal.h"
+        ]
+      },
+      "subDirs": [
+        "components/account_id/mojom"
+      ]
+    },
+    "components/account_manager_core": {
+      "graph": {
+        "nodes": [
+          {
+            "id": "account.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/account_manager_core/account.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "account.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/account_manager_core/account.h",
+            "inDegree": 4
+          },
+          {
+            "id": "account_addition_options.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/account_manager_core/account_addition_options.h",
+            "inDegree": 0
+          },
+          {
+            "id": "account_manager_facade.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/account_manager_core/account_manager_facade.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "account_manager_facade.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/account_manager_core/account_manager_facade.h",
+            "inDegree": 3
+          },
+          {
+            "id": "account_manager_facade_impl.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/account_manager_core/account_manager_facade_impl.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "account_manager_facade_impl.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/account_manager_core/account_manager_facade_impl.h",
+            "inDegree": 2
+          },
+          {
+            "id": "account_manager_facade_impl_unittest.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/account_manager_core/account_manager_facade_impl_unittest.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "account_manager_metrics.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/account_manager_core/account_manager_metrics.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "account_manager_metrics.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/account_manager_core/account_manager_metrics.h",
+            "inDegree": 1
+          },
+          {
+            "id": "account_manager_test_util.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/account_manager_core/account_manager_test_util.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "account_manager_test_util.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/account_manager_core/account_manager_test_util.h",
+            "inDegree": 1
+          },
+          {
+            "id": "account_upsertion_result.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/account_manager_core/account_upsertion_result.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "account_upsertion_result.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/account_manager_core/account_upsertion_result.h",
+            "inDegree": 0
+          },
+          {
+            "id": "mock_account_manager_facade.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/account_manager_core/mock_account_manager_facade.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "mock_account_manager_facade.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/account_manager_core/mock_account_manager_facade.h",
+            "inDegree": 1
+          },
+          {
+            "id": "pref_names.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/account_manager_core/pref_names.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "pref_names.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/account_manager_core/pref_names.h",
+            "inDegree": 0
+          },
+          {
+            "id": "check.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/check.h",
+            "inDegree": 2
+          },
+          {
+            "id": "check_op.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/check_op.h",
+            "inDegree": 1
+          },
+          {
+            "id": "gaia_id.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "google_apis/gaia/gaia_id.h",
+            "inDegree": 1
+          },
+          {
+            "id": "ostream",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "ostream",
+            "inDegree": 1
+          },
+          {
+            "id": "string",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "string",
+            "inDegree": 4
+          },
+          {
+            "id": "component_export.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/component_export.h",
+            "inDegree": 4
+          },
+          {
+            "id": "memory",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "memory",
+            "inDegree": 4
+          },
+          {
+            "id": "callback.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/functional/callback.h",
+            "inDegree": 1
+          },
+          {
+            "id": "observer_list_types.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/observer_list_types.h",
+            "inDegree": 1
+          },
+          {
+            "id": "google_service_auth_error.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "google_apis/gaia/google_service_auth_error.h",
+            "inDegree": 3
+          },
+          {
+            "id": "optional",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "optional",
+            "inDegree": 1
+          },
+          {
+            "id": "utility",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "utility",
+            "inDegree": 1
+          },
+          {
+            "id": "vector",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "vector",
+            "inDegree": 2
+          },
+          {
+            "id": "check_deref.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/check_deref.h",
+            "inDegree": 1
+          },
+          {
+            "id": "check_is_test.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/check_is_test.h",
+            "inDegree": 1
+          },
+          {
+            "id": "bind.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/test/bind.h",
+            "inDegree": 2
+          },
+          {
+            "id": "logging.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/logging.h",
+            "inDegree": 1
+          },
+          {
+            "id": "sequenced_task_runner.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/task/sequenced_task_runner.h",
+            "inDegree": 1
+          },
+          {
+            "id": "account_manager.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/account_manager_core/chromeos/account_manager.h",
+            "inDegree": 3
+          },
+          {
+            "id": "oauth2_access_token_fetcher.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "google_apis/gaia/oauth2_access_token_fetcher.h",
+            "inDegree": 2
+          },
+          {
+            "id": "callback_forward.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/functional/callback_forward.h",
+            "inDegree": 1
+          },
+          {
+            "id": "callback_helpers.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/functional/callback_helpers.h",
+            "inDegree": 1
+          },
+          {
+            "id": "raw_ref.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/memory/raw_ref.h",
+            "inDegree": 1
+          },
+          {
+            "id": "observer_list.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/observer_list.h",
+            "inDegree": 1
+          },
+          {
+            "id": "scoped_observation.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/scoped_observation.h",
+            "inDegree": 2
+          },
+          {
+            "id": "algorithm",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "algorithm",
+            "inDegree": 1
+          },
+          {
+            "id": "limits",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "limits",
+            "inDegree": 1
+          },
+          {
+            "id": "run_loop.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/run_loop.h",
+            "inDegree": 1
+          },
+          {
+            "id": "gmock_callback_support.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/test/gmock_callback_support.h",
+            "inDegree": 1
+          },
+          {
+            "id": "run_until.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/test/run_until.h",
+            "inDegree": 1
+          },
+          {
+            "id": "task_environment.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/test/task_environment.h",
+            "inDegree": 1
+          },
+          {
+            "id": "test_future.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/test/test_future.h",
+            "inDegree": 1
+          },
+          {
+            "id": "time.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/time/time.h",
+            "inDegree": 1
+          },
+          {
+            "id": "policy_pref_names.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/policy/core/common/policy_pref_names.h",
+            "inDegree": 1
+          },
+          {
+            "id": "pref_registry_simple.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/prefs/pref_registry_simple.h",
+            "inDegree": 1
+          },
+          {
+            "id": "testing_pref_service.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/prefs/testing_pref_service.h",
+            "inDegree": 1
+          },
+          {
+            "id": "oauth2_access_token_consumer.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "google_apis/gaia/oauth2_access_token_consumer.h",
+            "inDegree": 1
+          },
+          {
+            "id": "weak_wrapper_shared_url_loader_factory.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "services/network/public/cpp/weak_wrapper_shared_url_loader_factory.h",
+            "inDegree": 1
+          },
+          {
+            "id": "test_url_loader_factory.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "services/network/test/test_url_loader_factory.h",
+            "inDegree": 1
+          },
+          {
+            "id": "gmock.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "testing/gmock/include/gmock/gmock.h",
+            "inDegree": 1
+          },
+          {
+            "id": "gtest.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "testing/gtest/include/gtest/gtest.h",
+            "inDegree": 1
+          },
+          {
+            "id": "histogram_functions.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/metrics/histogram_functions.h",
+            "inDegree": 1
+          }
+        ],
+        "links": [
+          {
+            "source": "account.cc",
+            "target": "account.h"
+          },
+          {
+            "source": "account.cc",
+            "target": "check.h"
+          },
+          {
+            "source": "account.cc",
+            "target": "check_op.h"
+          },
+          {
+            "source": "account.cc",
+            "target": "gaia_id.h"
+          },
+          {
+            "source": "account.h",
+            "target": "ostream"
+          },
+          {
+            "source": "account.h",
+            "target": "string"
+          },
+          {
+            "source": "account.h",
+            "target": "component_export.h"
+          },
+          {
+            "source": "account_addition_options.h",
+            "target": "component_export.h"
+          },
+          {
+            "source": "account_manager_facade.cc",
+            "target": "account_manager_facade.h"
+          },
+          {
+            "source": "account_manager_facade.h",
+            "target": "memory"
+          },
+          {
+            "source": "account_manager_facade.h",
+            "target": "string"
+          },
+          {
+            "source": "account_manager_facade.h",
+            "target": "component_export.h"
+          },
+          {
+            "source": "account_manager_facade.h",
+            "target": "callback.h"
+          },
+          {
+            "source": "account_manager_facade.h",
+            "target": "observer_list_types.h"
+          },
+          {
+            "source": "account_manager_facade.h",
+            "target": "account.h"
+          },
+          {
+            "source": "account_manager_facade.h",
+            "target": "google_service_auth_error.h"
+          },
+          {
+            "source": "account_manager_facade_impl.cc",
+            "target": "account_manager_facade_impl.h"
+          },
+          {
+            "source": "account_manager_facade_impl.cc",
+            "target": "memory"
+          },
+          {
+            "source": "account_manager_facade_impl.cc",
+            "target": "optional"
+          },
+          {
+            "source": "account_manager_facade_impl.cc",
+            "target": "string"
+          },
+          {
+            "source": "account_manager_facade_impl.cc",
+            "target": "utility"
+          },
+          {
+            "source": "account_manager_facade_impl.cc",
+            "target": "vector"
+          },
+          {
+            "source": "account_manager_facade_impl.cc",
+            "target": "check.h"
+          },
+          {
+            "source": "account_manager_facade_impl.cc",
+            "target": "check_deref.h"
+          },
+          {
+            "source": "account_manager_facade_impl.cc",
+            "target": "check_is_test.h"
+          },
+          {
+            "source": "account_manager_facade_impl.cc",
+            "target": "bind.h"
+          },
+          {
+            "source": "account_manager_facade_impl.cc",
+            "target": "logging.h"
+          },
+          {
+            "source": "account_manager_facade_impl.cc",
+            "target": "sequenced_task_runner.h"
+          },
+          {
+            "source": "account_manager_facade_impl.cc",
+            "target": "account.h"
+          },
+          {
+            "source": "account_manager_facade_impl.cc",
+            "target": "account_manager.h"
+          },
+          {
+            "source": "account_manager_facade_impl.cc",
+            "target": "google_service_auth_error.h"
+          },
+          {
+            "source": "account_manager_facade_impl.cc",
+            "target": "oauth2_access_token_fetcher.h"
+          },
+          {
+            "source": "account_manager_facade_impl.h",
+            "target": "memory"
+          },
+          {
+            "source": "account_manager_facade_impl.h",
+            "target": "string"
+          },
+          {
+            "source": "account_manager_facade_impl.h",
+            "target": "vector"
+          },
+          {
+            "source": "account_manager_facade_impl.h",
+            "target": "component_export.h"
+          },
+          {
+            "source": "account_manager_facade_impl.h",
+            "target": "callback_forward.h"
+          },
+          {
+            "source": "account_manager_facade_impl.h",
+            "target": "callback_helpers.h"
+          },
+          {
+            "source": "account_manager_facade_impl.h",
+            "target": "raw_ref.h"
+          },
+          {
+            "source": "account_manager_facade_impl.h",
+            "target": "observer_list.h"
+          },
+          {
+            "source": "account_manager_facade_impl.h",
+            "target": "scoped_observation.h"
+          },
+          {
+            "source": "account_manager_facade_impl.h",
+            "target": "account_manager_facade.h"
+          },
+          {
+            "source": "account_manager_facade_impl.h",
+            "target": "account_manager.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "account_manager_facade_impl.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "algorithm"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "limits"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "memory"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "run_loop.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "scoped_observation.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "bind.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "gmock_callback_support.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "run_until.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "task_environment.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "test_future.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "time.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "account.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "account_manager_facade.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "account_manager_test_util.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "account_manager.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "mock_account_manager_facade.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "policy_pref_names.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "pref_registry_simple.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "testing_pref_service.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "google_service_auth_error.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "oauth2_access_token_consumer.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "oauth2_access_token_fetcher.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "weak_wrapper_shared_url_loader_factory.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "test_url_loader_factory.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "gmock.h"
+          },
+          {
+            "source": "account_manager_facade_impl_unittest.cc",
+            "target": "gtest.h"
+          },
+          {
+            "source": "account_manager_metrics.cc",
+            "target": "account_manager_metrics.h"
+          },
+          {
+            "source": "account_manager_metrics.cc",
+            "target": "histogram_functions.h"
+          }
+        ],
+        "leafNodes": [
+          "account.cc",
+          "account_addition_options.h",
+          "account_manager_facade.cc",
+          "account_manager_facade_impl.cc",
+          "account_manager_facade_impl_unittest.cc",
+          "account_manager_metrics.cc",
+          "account_manager_test_util.cc",
+          "account_upsertion_result.cc",
+          "account_upsertion_result.h",
+          "mock_account_manager_facade.cc",
+          "pref_names.cc",
+          "pref_names.h"
+        ]
+      },
+      "subDirs": [
+        "components/account_manager_core/chromeos"
+      ]
+    },
+    "components/background_task_scheduler": {
+      "graph": {
+        "nodes": [
+          {
+            "id": "background_task.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/background_task_scheduler/background_task.h",
+            "inDegree": 0
+          },
+          {
+            "id": "background_task_scheduler.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/background_task_scheduler/background_task_scheduler.h",
+            "inDegree": 1
+          },
+          {
+            "id": "background_task_scheduler_factory.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/background_task_scheduler/background_task_scheduler_factory.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "background_task_scheduler_factory.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/background_task_scheduler/background_task_scheduler_factory.h",
+            "inDegree": 1
+          },
+          {
+            "id": "task_ids.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/background_task_scheduler/task_ids.h",
+            "inDegree": 2
+          },
+          {
+            "id": "task_info.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/background_task_scheduler/task_info.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "task_info.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/background_task_scheduler/task_info.h",
+            "inDegree": 2
+          },
+          {
+            "id": "task_parameters.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/background_task_scheduler/task_parameters.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "task_parameters.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/background_task_scheduler/task_parameters.h",
+            "inDegree": 2
+          },
+          {
+            "id": "callback.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/functional/callback.h",
+            "inDegree": 1
+          },
+          {
+            "id": "simple_factory_key.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/keyed_service/core/simple_factory_key.h",
+            "inDegree": 1
+          },
+          {
+            "id": "keyed_service.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/keyed_service/core/keyed_service.h",
+            "inDegree": 1
+          },
+          {
+            "id": "build_config.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "build/build_config.h",
+            "inDegree": 1
+          },
+          {
+            "id": "no_destructor.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/no_destructor.h",
+            "inDegree": 1
+          },
+          {
+            "id": "native_task_scheduler.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/background_task_scheduler/internal/android/native_task_scheduler.h",
+            "inDegree": 1
+          },
+          {
+            "id": "stdint.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "stdint.h",
+            "inDegree": 1
+          },
+          {
+            "id": "optional",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "optional",
+            "inDegree": 1
+          },
+          {
+            "id": "string",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "string",
+            "inDegree": 1
+          }
+        ],
+        "links": [
+          {
+            "source": "background_task.h",
+            "target": "callback.h"
+          },
+          {
+            "source": "background_task.h",
+            "target": "task_parameters.h"
+          },
+          {
+            "source": "background_task.h",
+            "target": "simple_factory_key.h"
+          },
+          {
+            "source": "background_task_scheduler.h",
+            "target": "task_ids.h"
+          },
+          {
+            "source": "background_task_scheduler.h",
+            "target": "task_info.h"
+          },
+          {
+            "source": "background_task_scheduler.h",
+            "target": "keyed_service.h"
+          },
+          {
+            "source": "background_task_scheduler_factory.cc",
+            "target": "background_task_scheduler_factory.h"
+          },
+          {
+            "source": "background_task_scheduler_factory.cc",
+            "target": "build_config.h"
+          },
+          {
+            "source": "background_task_scheduler_factory.cc",
+            "target": "background_task_scheduler.h"
+          },
+          {
+            "source": "background_task_scheduler_factory.cc",
+            "target": "no_destructor.h"
+          },
+          {
+            "source": "background_task_scheduler_factory.cc",
+            "target": "native_task_scheduler.h"
+          },
+          {
+            "source": "task_info.cc",
+            "target": "task_info.h"
+          },
+          {
+            "source": "task_info.h",
+            "target": "stdint.h"
+          },
+          {
+            "source": "task_info.h",
+            "target": "optional"
+          },
+          {
+            "source": "task_info.h",
+            "target": "string"
+          },
+          {
+            "source": "task_info.h",
+            "target": "task_ids.h"
+          },
+          {
+            "source": "task_parameters.cc",
+            "target": "task_parameters.h"
+          }
+        ],
+        "leafNodes": [
+          "background_task.h",
+          "background_task_scheduler_factory.cc",
+          "task_info.cc",
+          "task_parameters.cc"
+        ]
+      },
+      "subDirs": [
+        "components/background_task_scheduler/android",
+        "components/background_task_scheduler/internal"
+      ]
+    },
+    "components/contextual_search": {
+      "graph": {
+        "nodes": [
+          {
+            "id": "contextual_search_context_controller.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/contextual_search_context_controller.h",
+            "inDegree": 8
+          },
+          {
+            "id": "contextual_search_metrics_recorder.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/contextual_search_metrics_recorder.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "contextual_search_metrics_recorder.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/contextual_search_metrics_recorder.h",
+            "inDegree": 10
+          },
+          {
+            "id": "contextual_search_metrics_recorder_unittest.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/contextual_search_metrics_recorder_unittest.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "contextual_search_service.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/contextual_search_service.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "contextual_search_service.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/contextual_search_service.h",
+            "inDegree": 4
+          },
+          {
+            "id": "contextual_search_service_unittest.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/contextual_search_service_unittest.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "contextual_search_session_entry.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/contextual_search_session_entry.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "contextual_search_session_entry.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/contextual_search_session_entry.h",
+            "inDegree": 3
+          },
+          {
+            "id": "contextual_search_session_entry_unittest.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/contextual_search_session_entry_unittest.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "contextual_search_session_handle.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/contextual_search_session_handle.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "contextual_search_session_handle.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/contextual_search_session_handle.h",
+            "inDegree": 5
+          },
+          {
+            "id": "contextual_search_session_handle_unittest.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/contextual_search_session_handle_unittest.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "contextual_search_types.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/contextual_search_types.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "contextual_search_types.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/contextual_search_types.h",
+            "inDegree": 9
+          },
+          {
+            "id": "drive_file_sanitizer.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/drive_file_sanitizer.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "drive_file_sanitizer.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/drive_file_sanitizer.h",
+            "inDegree": 2
+          },
+          {
+            "id": "drive_file_sanitizer_unittest.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/drive_file_sanitizer_unittest.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "fake_variations_client.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/fake_variations_client.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "fake_variations_client.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/fake_variations_client.h",
+            "inDegree": 2
+          },
+          {
+            "id": "input_state_model.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/input_state_model.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "input_state_model.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/input_state_model.h",
+            "inDegree": 2
+          },
+          {
+            "id": "input_state_model_routing.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/input_state_model_routing.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "input_state_model_routing.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/input_state_model_routing.h",
+            "inDegree": 4
+          },
+          {
+            "id": "input_state_model_routing_unittest.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/input_state_model_routing_unittest.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "input_state_model_unittest.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/input_state_model_unittest.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "mock_contextual_search_context_controller.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/mock_contextual_search_context_controller.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "mock_contextual_search_context_controller.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/mock_contextual_search_context_controller.h",
+            "inDegree": 3
+          },
+          {
+            "id": "mock_contextual_search_service.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/mock_contextual_search_service.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "mock_contextual_search_service.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/mock_contextual_search_service.h",
+            "inDegree": 0
+          },
+          {
+            "id": "mock_contextual_search_session_handle.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/mock_contextual_search_session_handle.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "mock_contextual_search_session_handle.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/mock_contextual_search_session_handle.h",
+            "inDegree": 0
+          },
+          {
+            "id": "pref_names.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/pref_names.h",
+            "inDegree": 4
+          },
+          {
+            "id": "search_content_sharing_policy_handler.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/search_content_sharing_policy_handler.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "search_content_sharing_policy_handler.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/search_content_sharing_policy_handler.h",
+            "inDegree": 0
+          },
+          {
+            "id": "search_content_sharing_policy_handler_unittest.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/search_content_sharing_policy_handler_unittest.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "map",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "map",
+            "inDegree": 6
+          },
+          {
+            "id": "memory",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "memory",
+            "inDegree": 8
+          },
+          {
+            "id": "optional",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "optional",
+            "inDegree": 14
+          },
+          {
+            "id": "string",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "string",
+            "inDegree": 11
+          },
+          {
+            "id": "callback.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/functional/callback.h",
+            "inDegree": 3
+          },
+          {
+            "id": "raw_ptr.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/memory/raw_ptr.h",
+            "inDegree": 3
+          },
+          {
+            "id": "observer_list_types.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/observer_list_types.h",
+            "inDegree": 1
+          },
+          {
+            "id": "lens_bitmap_processing.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/lens/lens_bitmap_processing.h",
+            "inDegree": 1
+          },
+          {
+            "id": "lens_overlay_invocation_source.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/lens/lens_overlay_invocation_source.h",
+            "inDegree": 3
+          },
+          {
+            "id": "input_state.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/omnibox/common/input_state.h",
+            "inDegree": 9
+          },
+          {
+            "id": "aim_query.pb.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "third_party/lens_server_proto/aim_query.pb.h",
+            "inDegree": 1
+          },
+          {
+            "id": "lens_overlay_client_context.pb.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "third_party/lens_server_proto/lens_overlay_client_context.pb.h",
+            "inDegree": 1
+          },
+          {
+            "id": "lens_overlay_image_crop.pb.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "third_party/lens_server_proto/lens_overlay_image_crop.pb.h",
+            "inDegree": 1
+          },
+          {
+            "id": "lens_overlay_request_id.pb.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "third_party/lens_server_proto/lens_overlay_request_id.pb.h",
+            "inDegree": 3
+          },
+          {
+            "id": "lens_overlay_server.pb.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "third_party/lens_server_proto/lens_overlay_server.pb.h",
+            "inDegree": 1
+          },
+          {
+            "id": "lens_overlay_visual_search_interaction_data.pb.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "third_party/lens_server_proto/lens_overlay_visual_search_interaction_data.pb.h",
+            "inDegree": 1
+          },
+          {
+            "id": "chrome_aim_entry_point.pb.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "third_party/omnibox_proto/chrome_aim_entry_point.pb.h",
+            "inDegree": 1
+          },
+          {
+            "id": "string_view",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "string_view",
+            "inDegree": 8
+          },
+          {
+            "id": "histogram_functions.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/metrics/histogram_functions.h",
+            "inDegree": 2
+          },
+          {
+            "id": "user_metrics.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/metrics/user_metrics.h",
+            "inDegree": 1
+          },
+          {
+            "id": "strcat.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/strings/strcat.h",
+            "inDegree": 1
+          },
+          {
+            "id": "elapsed_timer.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/timer/elapsed_timer.h",
+            "inDegree": 1
+          },
+          {
+            "id": "lens_overlay_mime_type.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/lens/lens_overlay_mime_type.h",
+            "inDegree": 6
+          },
+          {
+            "id": "model_mode.pb.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "third_party/omnibox_proto/model_mode.pb.h",
+            "inDegree": 2
+          },
+          {
+            "id": "tool_mode.pb.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "third_party/omnibox_proto/tool_mode.pb.h",
+            "inDegree": 2
+          },
+          {
+            "id": "set",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "set",
+            "inDegree": 3
+          },
+          {
+            "id": "vector",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "vector",
+            "inDegree": 9
+          },
+          {
+            "id": "composebox_query.mojom.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/omnibox/composebox/composebox_query.mojom.h",
+            "inDegree": 1
+          },
+          {
+            "id": "input_type.pb.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "third_party/omnibox_proto/input_type.pb.h",
+            "inDegree": 3
+          },
+          {
+            "id": "histogram_tester.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/test/metrics/histogram_tester.h",
+            "inDegree": 2
+          },
+          {
+            "id": "user_action_tester.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/test/metrics/user_action_tester.h",
+            "inDegree": 1
+          },
+          {
+            "id": "task_environment.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/test/task_environment.h",
+            "inDegree": 3
+          },
+          {
+            "id": "unguessable_token.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/unguessable_token.h",
+            "inDegree": 9
+          },
+          {
+            "id": "gtest.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "testing/gtest/include/gtest/gtest.h",
+            "inDegree": 6
+          },
+          {
+            "id": "utility",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "utility",
+            "inDegree": 4
+          },
+          {
+            "id": "bind.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/test/bind.h",
+            "inDegree": 3
+          },
+          {
+            "id": "location.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/location.h",
+            "inDegree": 1
+          },
+          {
+            "id": "ptr_util.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/memory/ptr_util.h",
+            "inDegree": 3
+          },
+          {
+            "id": "sequenced_task_runner.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/task/sequenced_task_runner.h",
+            "inDegree": 1
+          },
+          {
+            "id": "composebox_query_controller.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/contextual_search/internal/composebox_query_controller.h",
+            "inDegree": 1
+          },
+          {
+            "id": "pref_registry_syncable.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/pref_registry/pref_registry_syncable.h",
+            "inDegree": 1
+          },
+          {
+            "id": "pref_registry_simple.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/prefs/pref_registry_simple.h",
+            "inDegree": 1
+          },
+          {
+            "id": "template_url_service.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/search_engines/template_url_service.h",
+            "inDegree": 1
+          },
+          {
+            "id": "identity_manager.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/signin/public/identity_manager/identity_manager.h",
+            "inDegree": 2
+          },
+          {
+            "id": "variations_client.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/variations/variations_client.h",
+            "inDegree": 3
+          },
+          {
+            "id": "channel.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/version_info/channel.h",
+            "inDegree": 2
+          },
+          {
+            "id": "shared_url_loader_factory.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "services/network/public/cpp/shared_url_loader_factory.h",
+            "inDegree": 3
+          },
+          {
+            "id": "weak_ptr.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/memory/weak_ptr.h",
+            "inDegree": 3
+          },
+          {
+            "id": "keyed_service.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/keyed_service/core/keyed_service.h",
+            "inDegree": 1
+          },
+          {
+            "id": "pref_service.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/prefs/pref_service.h",
+            "inDegree": 3
+          },
+          {
+            "id": "run_loop.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/run_loop.h",
+            "inDegree": 1
+          },
+          {
+            "id": "scoped_observation.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/scoped_observation.h",
+            "inDegree": 3
+          },
+          {
+            "id": "scoped_feature_list.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/test/scoped_feature_list.h",
+            "inDegree": 3
+          },
+          {
+            "id": "lens_features.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/lens/lens_features.h",
+            "inDegree": 3
+          },
+          {
+            "id": "testing_pref_service.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/prefs/testing_pref_service.h",
+            "inDegree": 2
+          },
+          {
+            "id": "search_engines_test_environment.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/search_engines/search_engines_test_environment.h",
+            "inDegree": 1
+          },
+          {
+            "id": "identity_test_environment.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/signin/public/identity_manager/identity_test_environment.h",
+            "inDegree": 2
+          },
+          {
+            "id": "weak_wrapper_shared_url_loader_factory.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "services/network/public/cpp/weak_wrapper_shared_url_loader_factory.h",
+            "inDegree": 1
+          },
+          {
+            "id": "test_url_loader_factory.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "services/network/test/test_url_loader_factory.h",
+            "inDegree": 1
+          },
+          {
+            "id": "gmock.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "testing/gmock/include/gmock/gmock.h",
+            "inDegree": 3
+          },
+          {
+            "id": "modality_chip_props.pb.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "third_party/lens_server_proto/modality_chip_props.pb.h",
+            "inDegree": 2
+          },
+          {
+            "id": "contextual_input.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/lens/contextual_input.h",
+            "inDegree": 7
+          },
+          {
+            "id": "observer_list.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/observer_list.h",
+            "inDegree": 2
+          },
+          {
+            "id": "mock_callback.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/test/mock_callback.h",
+            "inDegree": 2
+          },
+          {
+            "id": "gurl.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "url/gurl.h",
+            "inDegree": 6
+          },
+          {
+            "id": "algorithm",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "algorithm",
+            "inDegree": 3
+          },
+          {
+            "id": "ranges",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "ranges",
+            "inDegree": 1
+          },
+          {
+            "id": "flat_set.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/containers/flat_set.h",
+            "inDegree": 2
+          },
+          {
+            "id": "no_destructor.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/no_destructor.h",
+            "inDegree": 1
+          },
+          {
+            "id": "string_util.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/strings/string_util.h",
+            "inDegree": 2
+          },
+          {
+            "id": "timer.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/timer/timer.h",
+            "inDegree": 1
+          },
+          {
+            "id": "account_utils.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/contextual_tasks/public/account_utils.h",
+            "inDegree": 1
+          },
+          {
+            "id": "features.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/contextual_tasks/public/features.h",
+            "inDegree": 2
+          },
+          {
+            "id": "query_contextualizer.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/contextual_tasks/public/query_contextualizer.h",
+            "inDegree": 2
+          },
+          {
+            "id": "lens_overlay_response.pb.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/lens/proto/server/lens_overlay_response.pb.h",
+            "inDegree": 1
+          },
+          {
+            "id": "composebox_features.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/omnibox/common/composebox_features.h",
+            "inDegree": 5
+          },
+          {
+            "id": "accounts_in_cookie_jar_info.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/signin/public/identity_manager/accounts_in_cookie_jar_info.h",
+            "inDegree": 1
+          },
+          {
+            "id": "aim_communication.pb.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "third_party/lens_server_proto/aim_communication.pb.h",
+            "inDegree": 1
+          },
+          {
+            "id": "callback_list.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/callback_list.h",
+            "inDegree": 2
+          },
+          {
+            "id": "flat_map.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/containers/flat_map.h",
+            "inDegree": 1
+          },
+          {
+            "id": "span.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/containers/span.h",
+            "inDegree": 1
+          },
+          {
+            "id": "gtest_prod_util.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/gtest_prod_util.h",
+            "inDegree": 2
+          },
+          {
+            "id": "time.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/time/time.h",
+            "inDegree": 2
+          },
+          {
+            "id": "session_id.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/sessions/core/session_id.h",
+            "inDegree": 2
+          },
+          {
+            "id": "big_buffer.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "mojo/public/cpp/base/big_buffer.h",
+            "inDegree": 2
+          },
+          {
+            "id": "callback_helpers.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/functional/callback_helpers.h",
+            "inDegree": 1
+          },
+          {
+            "id": "string_number_conversions.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/strings/string_number_conversions.h",
+            "inDegree": 1
+          },
+          {
+            "id": "sanitized_object.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/memory/sanitized_object.h",
+            "inDegree": 1
+          },
+          {
+            "id": "stddef.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "stddef.h",
+            "inDegree": 1
+          },
+          {
+            "id": "utf_string_conversion_utils.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/strings/utf_string_conversion_utils.h",
+            "inDegree": 1
+          },
+          {
+            "id": "icu_utf.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/third_party/icu/icu_utf.h",
+            "inDegree": 1
+          },
+          {
+            "id": "uchar.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "third_party/icu/source/common/unicode/uchar.h",
+            "inDegree": 1
+          },
+          {
+            "id": "variations.mojom.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/variations/variations.mojom.h",
+            "inDegree": 1
+          },
+          {
+            "id": "check.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/check.h",
+            "inDegree": 1
+          },
+          {
+            "id": "feature_list.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/feature_list.h",
+            "inDegree": 1
+          },
+          {
+            "id": "logging.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/logging.h",
+            "inDegree": 1
+          },
+          {
+            "id": "omnibox_features.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/omnibox/common/omnibox_features.h",
+            "inDegree": 1
+          },
+          {
+            "id": "signin_buildflags.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/signin/public/base/signin_buildflags.h",
+            "inDegree": 1
+          },
+          {
+            "id": "url_util.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "net/base/url_util.h",
+            "inDegree": 2
+          },
+          {
+            "id": "rule_set.pb.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "third_party/omnibox_proto/rule_set.pb.h",
+            "inDegree": 1
+          },
+          {
+            "id": "tool_config.pb.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "third_party/omnibox_proto/tool_config.pb.h",
+            "inDegree": 3
+          },
+          {
+            "id": "raw_ref.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/memory/raw_ref.h",
+            "inDegree": 1
+          },
+          {
+            "id": "pref_change_registrar.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/prefs/pref_change_registrar.h",
+            "inDegree": 1
+          },
+          {
+            "id": "searchbox_config.pb.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "third_party/omnibox_proto/searchbox_config.pb.h",
+            "inDegree": 1
+          },
+          {
+            "id": "cstddef",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "cstddef",
+            "inDegree": 2
+          },
+          {
+            "id": "fixed_flat_map.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/containers/fixed_flat_map.h",
+            "inDegree": 1
+          },
+          {
+            "id": "notreached.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/notreached.h",
+            "inDegree": 1
+          },
+          {
+            "id": "safe_conversions.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/numerics/safe_conversions.h",
+            "inDegree": 1
+          },
+          {
+            "id": "aim_eligibility_response.pb.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "third_party/omnibox_proto/aim_eligibility_response.pb.h",
+            "inDegree": 2
+          },
+          {
+            "id": "url_param.pb.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "third_party/omnibox_proto/url_param.pb.h",
+            "inDegree": 1
+          },
+          {
+            "id": "model_config.pb.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "third_party/omnibox_proto/model_config.pb.h",
+            "inDegree": 1
+          }
+        ],
+        "links": [
+          {
+            "source": "contextual_search_context_controller.h",
+            "target": "map"
+          },
+          {
+            "source": "contextual_search_context_controller.h",
+            "target": "memory"
+          },
+          {
+            "source": "contextual_search_context_controller.h",
+            "target": "optional"
+          },
+          {
+            "source": "contextual_search_context_controller.h",
+            "target": "string"
+          },
+          {
+            "source": "contextual_search_context_controller.h",
+            "target": "callback.h"
+          },
+          {
+            "source": "contextual_search_context_controller.h",
+            "target": "raw_ptr.h"
+          },
+          {
+            "source": "contextual_search_context_controller.h",
+            "target": "observer_list_types.h"
+          },
+          {
+            "source": "contextual_search_context_controller.h",
+            "target": "contextual_search_types.h"
+          },
+          {
+            "source": "contextual_search_context_controller.h",
+            "target": "lens_bitmap_processing.h"
+          },
+          {
+            "source": "contextual_search_context_controller.h",
+            "target": "lens_overlay_invocation_source.h"
+          },
+          {
+            "source": "contextual_search_context_controller.h",
+            "target": "input_state.h"
+          },
+          {
+            "source": "contextual_search_context_controller.h",
+            "target": "aim_query.pb.h"
+          },
+          {
+            "source": "contextual_search_context_controller.h",
+            "target": "lens_overlay_client_context.pb.h"
+          },
+          {
+            "source": "contextual_search_context_controller.h",
+            "target": "lens_overlay_image_crop.pb.h"
+          },
+          {
+            "source": "contextual_search_context_controller.h",
+            "target": "lens_overlay_request_id.pb.h"
+          },
+          {
+            "source": "contextual_search_context_controller.h",
+            "target": "lens_overlay_server.pb.h"
+          },
+          {
+            "source": "contextual_search_context_controller.h",
+            "target": "lens_overlay_visual_search_interaction_data.pb.h"
+          },
+          {
+            "source": "contextual_search_context_controller.h",
+            "target": "chrome_aim_entry_point.pb.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder.cc",
+            "target": "contextual_search_metrics_recorder.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder.cc",
+            "target": "string_view"
+          },
+          {
+            "source": "contextual_search_metrics_recorder.cc",
+            "target": "histogram_functions.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder.cc",
+            "target": "user_metrics.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder.cc",
+            "target": "strcat.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder.cc",
+            "target": "elapsed_timer.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder.cc",
+            "target": "lens_overlay_mime_type.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder.cc",
+            "target": "input_state.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder.cc",
+            "target": "model_mode.pb.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder.cc",
+            "target": "tool_mode.pb.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder.h",
+            "target": "map"
+          },
+          {
+            "source": "contextual_search_metrics_recorder.h",
+            "target": "memory"
+          },
+          {
+            "source": "contextual_search_metrics_recorder.h",
+            "target": "optional"
+          },
+          {
+            "source": "contextual_search_metrics_recorder.h",
+            "target": "set"
+          },
+          {
+            "source": "contextual_search_metrics_recorder.h",
+            "target": "string"
+          },
+          {
+            "source": "contextual_search_metrics_recorder.h",
+            "target": "vector"
+          },
+          {
+            "source": "contextual_search_metrics_recorder.h",
+            "target": "contextual_search_types.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder.h",
+            "target": "lens_overlay_mime_type.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder.h",
+            "target": "input_state.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder.h",
+            "target": "composebox_query.mojom.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder.h",
+            "target": "input_type.pb.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder_unittest.cc",
+            "target": "contextual_search_metrics_recorder.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder_unittest.cc",
+            "target": "histogram_tester.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder_unittest.cc",
+            "target": "user_action_tester.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder_unittest.cc",
+            "target": "task_environment.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder_unittest.cc",
+            "target": "unguessable_token.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder_unittest.cc",
+            "target": "lens_overlay_mime_type.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder_unittest.cc",
+            "target": "input_state.h"
+          },
+          {
+            "source": "contextual_search_metrics_recorder_unittest.cc",
+            "target": "gtest.h"
+          },
+          {
+            "source": "contextual_search_service.cc",
+            "target": "contextual_search_service.h"
+          },
+          {
+            "source": "contextual_search_service.cc",
+            "target": "utility"
+          },
+          {
+            "source": "contextual_search_service.cc",
+            "target": "bind.h"
+          },
+          {
+            "source": "contextual_search_service.cc",
+            "target": "location.h"
+          },
+          {
+            "source": "contextual_search_service.cc",
+            "target": "ptr_util.h"
+          },
+          {
+            "source": "contextual_search_service.cc",
+            "target": "sequenced_task_runner.h"
+          },
+          {
+            "source": "contextual_search_service.cc",
+            "target": "unguessable_token.h"
+          },
+          {
+            "source": "contextual_search_service.cc",
+            "target": "contextual_search_context_controller.h"
+          },
+          {
+            "source": "contextual_search_service.cc",
+            "target": "contextual_search_metrics_recorder.h"
+          },
+          {
+            "source": "contextual_search_service.cc",
+            "target": "contextual_search_session_entry.h"
+          },
+          {
+            "source": "contextual_search_service.cc",
+            "target": "input_state_model.h"
+          },
+          {
+            "source": "contextual_search_service.cc",
+            "target": "composebox_query_controller.h"
+          },
+          {
+            "source": "contextual_search_service.cc",
+            "target": "pref_names.h"
+          },
+          {
+            "source": "contextual_search_service.cc",
+            "target": "pref_registry_syncable.h"
+          },
+          {
+            "source": "contextual_search_service.cc",
+            "target": "pref_registry_simple.h"
+          },
+          {
+            "source": "contextual_search_service.cc",
+            "target": "template_url_service.h"
+          },
+          {
+            "source": "contextual_search_service.cc",
+            "target": "identity_manager.h"
+          },
+          {
+            "source": "contextual_search_service.cc",
+            "target": "variations_client.h"
+          },
+          {
+            "source": "contextual_search_service.cc",
+            "target": "channel.h"
+          },
+          {
+            "source": "contextual_search_service.cc",
+            "target": "shared_url_loader_factory.h"
+          },
+          {
+            "source": "contextual_search_service.h",
+            "target": "map"
+          },
+          {
+            "source": "contextual_search_service.h",
+            "target": "memory"
+          },
+          {
+            "source": "contextual_search_service.h",
+            "target": "optional"
+          },
+          {
+            "source": "contextual_search_service.h",
+            "target": "string"
+          },
+          {
+            "source": "contextual_search_service.h",
+            "target": "vector"
+          },
+          {
+            "source": "contextual_search_service.h",
+            "target": "weak_ptr.h"
+          },
+          {
+            "source": "contextual_search_service.h",
+            "target": "unguessable_token.h"
+          },
+          {
+            "source": "contextual_search_service.h",
+            "target": "contextual_search_context_controller.h"
+          },
+          {
+            "source": "contextual_search_service.h",
+            "target": "contextual_search_metrics_recorder.h"
+          },
+          {
+            "source": "contextual_search_service.h",
+            "target": "contextual_search_session_handle.h"
+          },
+          {
+            "source": "contextual_search_service.h",
+            "target": "keyed_service.h"
+          },
+          {
+            "source": "contextual_search_service.h",
+            "target": "lens_overlay_invocation_source.h"
+          },
+          {
+            "source": "contextual_search_service.h",
+            "target": "pref_service.h"
+          },
+          {
+            "source": "contextual_search_service.h",
+            "target": "channel.h"
+          },
+          {
+            "source": "contextual_search_service.h",
+            "target": "shared_url_loader_factory.h"
+          },
+          {
+            "source": "contextual_search_service_unittest.cc",
+            "target": "contextual_search_service.h"
+          },
+          {
+            "source": "contextual_search_service_unittest.cc",
+            "target": "run_loop.h"
+          },
+          {
+            "source": "contextual_search_service_unittest.cc",
+            "target": "scoped_observation.h"
+          },
+          {
+            "source": "contextual_search_service_unittest.cc",
+            "target": "bind.h"
+          },
+          {
+            "source": "contextual_search_service_unittest.cc",
+            "target": "scoped_feature_list.h"
+          },
+          {
+            "source": "contextual_search_service_unittest.cc",
+            "target": "task_environment.h"
+          },
+          {
+            "source": "contextual_search_service_unittest.cc",
+            "target": "contextual_search_types.h"
+          },
+          {
+            "source": "contextual_search_service_unittest.cc",
+            "target": "fake_variations_client.h"
+          },
+          {
+            "source": "contextual_search_service_unittest.cc",
+            "target": "mock_contextual_search_context_controller.h"
+          },
+          {
+            "source": "contextual_search_service_unittest.cc",
+            "target": "pref_names.h"
+          },
+          {
+            "source": "contextual_search_service_unittest.cc",
+            "target": "lens_features.h"
+          },
+          {
+            "source": "contextual_search_service_unittest.cc",
+            "target": "testing_pref_service.h"
+          },
+          {
+            "source": "contextual_search_service_unittest.cc",
+            "target": "search_engines_test_environment.h"
+          },
+          {
+            "source": "contextual_search_service_unittest.cc",
+            "target": "identity_test_environment.h"
+          },
+          {
+            "source": "contextual_search_service_unittest.cc",
+            "target": "variations_client.h"
+          },
+          {
+            "source": "contextual_search_service_unittest.cc",
+            "target": "shared_url_loader_factory.h"
+          },
+          {
+            "source": "contextual_search_service_unittest.cc",
+            "target": "weak_wrapper_shared_url_loader_factory.h"
+          },
+          {
+            "source": "contextual_search_service_unittest.cc",
+            "target": "test_url_loader_factory.h"
+          },
+          {
+            "source": "contextual_search_service_unittest.cc",
+            "target": "gmock.h"
+          },
+          {
+            "source": "contextual_search_service_unittest.cc",
+            "target": "gtest.h"
+          },
+          {
+            "source": "contextual_search_service_unittest.cc",
+            "target": "modality_chip_props.pb.h"
+          },
+          {
+            "source": "contextual_search_session_entry.cc",
+            "target": "contextual_search_session_entry.h"
+          },
+          {
+            "source": "contextual_search_session_entry.cc",
+            "target": "contextual_search_context_controller.h"
+          },
+          {
+            "source": "contextual_search_session_entry.cc",
+            "target": "contextual_search_metrics_recorder.h"
+          },
+          {
+            "source": "contextual_search_session_entry.h",
+            "target": "memory"
+          },
+          {
+            "source": "contextual_search_session_entry.h",
+            "target": "scoped_observation.h"
+          },
+          {
+            "source": "contextual_search_session_entry.h",
+            "target": "unguessable_token.h"
+          },
+          {
+            "source": "contextual_search_session_entry.h",
+            "target": "contextual_search_context_controller.h"
+          },
+          {
+            "source": "contextual_search_session_entry.h",
+            "target": "contextual_search_metrics_recorder.h"
+          },
+          {
+            "source": "contextual_search_session_entry.h",
+            "target": "contextual_input.h"
+          },
+          {
+            "source": "contextual_search_session_entry_unittest.cc",
+            "target": "contextual_search_session_entry.h"
+          },
+          {
+            "source": "contextual_search_session_entry_unittest.cc",
+            "target": "memory"
+          },
+          {
+            "source": "contextual_search_session_entry_unittest.cc",
+            "target": "ptr_util.h"
+          },
+          {
+            "source": "contextual_search_session_entry_unittest.cc",
+            "target": "raw_ptr.h"
+          },
+          {
+            "source": "contextual_search_session_entry_unittest.cc",
+            "target": "observer_list.h"
+          },
+          {
+            "source": "contextual_search_session_entry_unittest.cc",
+            "target": "mock_callback.h"
+          },
+          {
+            "source": "contextual_search_session_entry_unittest.cc",
+            "target": "unguessable_token.h"
+          },
+          {
+            "source": "contextual_search_session_entry_unittest.cc",
+            "target": "contextual_search_context_controller.h"
+          },
+          {
+            "source": "contextual_search_session_entry_unittest.cc",
+            "target": "mock_contextual_search_context_controller.h"
+          },
+          {
+            "source": "contextual_search_session_entry_unittest.cc",
+            "target": "contextual_search_metrics_recorder.h"
+          },
+          {
+            "source": "contextual_search_session_entry_unittest.cc",
+            "target": "lens_overlay_mime_type.h"
+          },
+          {
+            "source": "contextual_search_session_entry_unittest.cc",
+            "target": "gmock.h"
+          },
+          {
+            "source": "contextual_search_session_entry_unittest.cc",
+            "target": "gtest.h"
+          },
+          {
+            "source": "contextual_search_session_entry_unittest.cc",
+            "target": "gurl.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "contextual_search_session_handle.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "algorithm"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "optional"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "ranges"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "set"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "string_view"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "utility"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "vector"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "flat_set.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "ptr_util.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "weak_ptr.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "histogram_functions.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "no_destructor.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "string_util.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "timer.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "unguessable_token.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "contextual_search_context_controller.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "contextual_search_metrics_recorder.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "contextual_search_service.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "account_utils.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "features.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "query_contextualizer.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "contextual_input.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "lens_features.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "lens_overlay_response.pb.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "composebox_features.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "pref_service.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "accounts_in_cookie_jar_info.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "identity_manager.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "contextual_search_context_controller.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "contextual_search_types.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "pref_names.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "aim_communication.pb.h"
+          },
+          {
+            "source": "contextual_search_session_handle.cc",
+            "target": "modality_chip_props.pb.h"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "map"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "memory"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "optional"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "string"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "vector"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "callback_list.h"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "flat_map.h"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "flat_set.h"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "span.h"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "callback.h"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "gtest_prod_util.h"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "raw_ptr.h"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "weak_ptr.h"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "observer_list.h"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "scoped_observation.h"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "time.h"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "unguessable_token.h"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "contextual_search_context_controller.h"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "contextual_search_metrics_recorder.h"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "contextual_search_types.h"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "lens_overlay_invocation_source.h"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "session_id.h"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "big_buffer.h"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "lens_overlay_request_id.pb.h"
+          },
+          {
+            "source": "contextual_search_session_handle.h",
+            "target": "gurl.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "contextual_search_session_handle.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "memory"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "callback_helpers.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "string_number_conversions.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "bind.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "histogram_tester.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "mock_callback.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "scoped_feature_list.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "task_environment.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "unguessable_token.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "contextual_search_metrics_recorder.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "contextual_search_service.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "mock_contextual_search_context_controller.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "features.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "query_contextualizer.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "contextual_input.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "lens_features.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "composebox_features.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "testing_pref_service.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "identity_test_environment.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "big_buffer.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "gmock.h"
+          },
+          {
+            "source": "contextual_search_session_handle_unittest.cc",
+            "target": "gtest.h"
+          },
+          {
+            "source": "contextual_search_types.cc",
+            "target": "contextual_search_types.h"
+          },
+          {
+            "source": "contextual_search_types.cc",
+            "target": "optional"
+          },
+          {
+            "source": "contextual_search_types.h",
+            "target": "optional"
+          },
+          {
+            "source": "contextual_search_types.h",
+            "target": "string"
+          },
+          {
+            "source": "contextual_search_types.h",
+            "target": "sanitized_object.h"
+          },
+          {
+            "source": "contextual_search_types.h",
+            "target": "time.h"
+          },
+          {
+            "source": "contextual_search_types.h",
+            "target": "unguessable_token.h"
+          },
+          {
+            "source": "contextual_search_types.h",
+            "target": "contextual_input.h"
+          },
+          {
+            "source": "contextual_search_types.h",
+            "target": "session_id.h"
+          },
+          {
+            "source": "contextual_search_types.h",
+            "target": "lens_overlay_request_id.pb.h"
+          },
+          {
+            "source": "contextual_search_types.h",
+            "target": "gurl.h"
+          },
+          {
+            "source": "drive_file_sanitizer.cc",
+            "target": "drive_file_sanitizer.h"
+          },
+          {
+            "source": "drive_file_sanitizer.cc",
+            "target": "stddef.h"
+          },
+          {
+            "source": "drive_file_sanitizer.cc",
+            "target": "optional"
+          },
+          {
+            "source": "drive_file_sanitizer.cc",
+            "target": "string"
+          },
+          {
+            "source": "drive_file_sanitizer.cc",
+            "target": "string_view"
+          },
+          {
+            "source": "drive_file_sanitizer.cc",
+            "target": "string_util.h"
+          },
+          {
+            "source": "drive_file_sanitizer.cc",
+            "target": "utf_string_conversion_utils.h"
+          },
+          {
+            "source": "drive_file_sanitizer.cc",
+            "target": "icu_utf.h"
+          },
+          {
+            "source": "drive_file_sanitizer.cc",
+            "target": "uchar.h"
+          },
+          {
+            "source": "drive_file_sanitizer.h",
+            "target": "optional"
+          },
+          {
+            "source": "drive_file_sanitizer.h",
+            "target": "string"
+          },
+          {
+            "source": "drive_file_sanitizer.h",
+            "target": "string_view"
+          },
+          {
+            "source": "drive_file_sanitizer_unittest.cc",
+            "target": "drive_file_sanitizer.h"
+          },
+          {
+            "source": "drive_file_sanitizer_unittest.cc",
+            "target": "optional"
+          },
+          {
+            "source": "drive_file_sanitizer_unittest.cc",
+            "target": "string_view"
+          },
+          {
+            "source": "drive_file_sanitizer_unittest.cc",
+            "target": "gtest.h"
+          },
+          {
+            "source": "fake_variations_client.cc",
+            "target": "fake_variations_client.h"
+          },
+          {
+            "source": "fake_variations_client.h",
+            "target": "variations.mojom.h"
+          },
+          {
+            "source": "fake_variations_client.h",
+            "target": "variations_client.h"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "input_state_model.h"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "algorithm"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "map"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "set"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "string"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "string_view"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "vector"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "check.h"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "feature_list.h"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "logging.h"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "contextual_search_session_handle.h"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "contextual_search_types.h"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "input_state_model_routing.h"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "pref_names.h"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "contextual_input.h"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "composebox_features.h"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "input_state.h"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "omnibox_features.h"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "pref_service.h"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "signin_buildflags.h"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "url_util.h"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "input_type.pb.h"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "model_mode.pb.h"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "rule_set.pb.h"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "tool_config.pb.h"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "tool_mode.pb.h"
+          },
+          {
+            "source": "input_state_model.cc",
+            "target": "gurl.h"
+          },
+          {
+            "source": "input_state_model.h",
+            "target": "optional"
+          },
+          {
+            "source": "input_state_model.h",
+            "target": "string"
+          },
+          {
+            "source": "input_state_model.h",
+            "target": "vector"
+          },
+          {
+            "source": "input_state_model.h",
+            "target": "callback_list.h"
+          },
+          {
+            "source": "input_state_model.h",
+            "target": "callback.h"
+          },
+          {
+            "source": "input_state_model.h",
+            "target": "gtest_prod_util.h"
+          },
+          {
+            "source": "input_state_model.h",
+            "target": "raw_ref.h"
+          },
+          {
+            "source": "input_state_model.h",
+            "target": "contextual_search_session_handle.h"
+          },
+          {
+            "source": "input_state_model.h",
+            "target": "input_state_model_routing.h"
+          },
+          {
+            "source": "input_state_model.h",
+            "target": "input_state.h"
+          },
+          {
+            "source": "input_state_model.h",
+            "target": "pref_change_registrar.h"
+          },
+          {
+            "source": "input_state_model.h",
+            "target": "input_type.pb.h"
+          },
+          {
+            "source": "input_state_model.h",
+            "target": "searchbox_config.pb.h"
+          },
+          {
+            "source": "input_state_model_routing.cc",
+            "target": "input_state_model_routing.h"
+          },
+          {
+            "source": "input_state_model_routing.cc",
+            "target": "algorithm"
+          },
+          {
+            "source": "input_state_model_routing.cc",
+            "target": "cstddef"
+          },
+          {
+            "source": "input_state_model_routing.cc",
+            "target": "optional"
+          },
+          {
+            "source": "input_state_model_routing.cc",
+            "target": "string_view"
+          },
+          {
+            "source": "input_state_model_routing.cc",
+            "target": "utility"
+          },
+          {
+            "source": "input_state_model_routing.cc",
+            "target": "vector"
+          },
+          {
+            "source": "input_state_model_routing.cc",
+            "target": "fixed_flat_map.h"
+          },
+          {
+            "source": "input_state_model_routing.cc",
+            "target": "notreached.h"
+          },
+          {
+            "source": "input_state_model_routing.cc",
+            "target": "safe_conversions.h"
+          },
+          {
+            "source": "input_state_model_routing.cc",
+            "target": "contextual_search_types.h"
+          },
+          {
+            "source": "input_state_model_routing.cc",
+            "target": "contextual_input.h"
+          },
+          {
+            "source": "input_state_model_routing.cc",
+            "target": "lens_overlay_mime_type.h"
+          },
+          {
+            "source": "input_state_model_routing.cc",
+            "target": "composebox_features.h"
+          },
+          {
+            "source": "input_state_model_routing.cc",
+            "target": "input_state.h"
+          },
+          {
+            "source": "input_state_model_routing.cc",
+            "target": "url_util.h"
+          },
+          {
+            "source": "input_state_model_routing.cc",
+            "target": "aim_eligibility_response.pb.h"
+          },
+          {
+            "source": "input_state_model_routing.cc",
+            "target": "tool_config.pb.h"
+          },
+          {
+            "source": "input_state_model_routing.cc",
+            "target": "url_param.pb.h"
+          },
+          {
+            "source": "input_state_model_routing.cc",
+            "target": "gurl.h"
+          },
+          {
+            "source": "input_state_model_routing.h",
+            "target": "cstddef"
+          },
+          {
+            "source": "input_state_model_routing.h",
+            "target": "map"
+          },
+          {
+            "source": "input_state_model_routing.h",
+            "target": "optional"
+          },
+          {
+            "source": "input_state_model_routing.h",
+            "target": "string"
+          },
+          {
+            "source": "input_state_model_routing.h",
+            "target": "string_view"
+          },
+          {
+            "source": "input_state_model_routing.h",
+            "target": "vector"
+          },
+          {
+            "source": "input_state_model_routing.h",
+            "target": "input_state.h"
+          },
+          {
+            "source": "input_state_model_routing_unittest.cc",
+            "target": "input_state_model_routing.h"
+          },
+          {
+            "source": "input_state_model_routing_unittest.cc",
+            "target": "memory"
+          },
+          {
+            "source": "input_state_model_routing_unittest.cc",
+            "target": "optional"
+          },
+          {
+            "source": "input_state_model_routing_unittest.cc",
+            "target": "string"
+          },
+          {
+            "source": "input_state_model_routing_unittest.cc",
+            "target": "utility"
+          },
+          {
+            "source": "input_state_model_routing_unittest.cc",
+            "target": "vector"
+          },
+          {
+            "source": "input_state_model_routing_unittest.cc",
+            "target": "scoped_feature_list.h"
+          },
+          {
+            "source": "input_state_model_routing_unittest.cc",
+            "target": "contextual_search_types.h"
+          },
+          {
+            "source": "input_state_model_routing_unittest.cc",
+            "target": "contextual_input.h"
+          },
+          {
+            "source": "input_state_model_routing_unittest.cc",
+            "target": "lens_overlay_mime_type.h"
+          },
+          {
+            "source": "input_state_model_routing_unittest.cc",
+            "target": "composebox_features.h"
+          },
+          {
+            "source": "input_state_model_routing_unittest.cc",
+            "target": "input_state.h"
+          },
+          {
+            "source": "input_state_model_routing_unittest.cc",
+            "target": "gtest.h"
+          },
+          {
+            "source": "input_state_model_routing_unittest.cc",
+            "target": "aim_eligibility_response.pb.h"
+          },
+          {
+            "source": "input_state_model_routing_unittest.cc",
+            "target": "model_config.pb.h"
+          },
+          {
+            "source": "input_state_model_routing_unittest.cc",
+            "target": "tool_config.pb.h"
+          },
+          {
+            "source": "input_state_model_routing_unittest.cc",
+            "target": "gurl.h"
+          }
+        ],
+        "leafNodes": [
+          "contextual_search_metrics_recorder.cc",
+          "contextual_search_metrics_recorder_unittest.cc",
+          "contextual_search_service.cc",
+          "contextual_search_service_unittest.cc",
+          "contextual_search_session_entry.cc",
+          "contextual_search_session_entry_unittest.cc",
+          "contextual_search_session_handle.cc",
+          "contextual_search_session_handle_unittest.cc",
+          "contextual_search_types.cc",
+          "drive_file_sanitizer.cc",
+          "drive_file_sanitizer_unittest.cc",
+          "fake_variations_client.cc",
+          "input_state_model.cc",
+          "input_state_model_routing.cc",
+          "input_state_model_routing_unittest.cc",
+          "input_state_model_unittest.cc",
+          "mock_contextual_search_context_controller.cc",
+          "mock_contextual_search_service.cc",
+          "mock_contextual_search_service.h",
+          "mock_contextual_search_session_handle.cc",
+          "mock_contextual_search_session_handle.h",
+          "search_content_sharing_policy_handler.cc",
+          "search_content_sharing_policy_handler.h",
+          "search_content_sharing_policy_handler_unittest.cc"
+        ]
+      },
+      "subDirs": [
+        "components/contextual_search/android",
+        "components/contextual_search/consent_kit",
+        "components/contextual_search/footprints",
+        "components/contextual_search/internal"
+      ]
+    },
+    "components/upload_list": {
+      "graph": {
+        "nodes": [
+          {
+            "id": "combining_upload_list.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/upload_list/combining_upload_list.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "combining_upload_list.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/upload_list/combining_upload_list.h",
+            "inDegree": 2
+          },
+          {
+            "id": "combining_upload_list_unittest.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/upload_list/combining_upload_list_unittest.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "crash_upload_list.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/upload_list/crash_upload_list.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "crash_upload_list.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/upload_list/crash_upload_list.h",
+            "inDegree": 1
+          },
+          {
+            "id": "text_log_upload_list.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/upload_list/text_log_upload_list.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "text_log_upload_list.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/upload_list/text_log_upload_list.h",
+            "inDegree": 3
+          },
+          {
+            "id": "text_log_upload_list_unittest.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/upload_list/text_log_upload_list_unittest.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "upload_list.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/upload_list/upload_list.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "upload_list.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/upload_list/upload_list.h",
+            "inDegree": 3
+          },
+          {
+            "id": "algorithm",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "algorithm",
+            "inDegree": 3
+          },
+          {
+            "id": "iterator",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "iterator",
+            "inDegree": 2
+          },
+          {
+            "id": "utility",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "utility",
+            "inDegree": 3
+          },
+          {
+            "id": "time.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/time/time.h",
+            "inDegree": 5
+          },
+          {
+            "id": "vector",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "vector",
+            "inDegree": 3
+          },
+          {
+            "id": "array",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "array",
+            "inDegree": 1
+          },
+          {
+            "id": "file_path.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/files/file_path.h",
+            "inDegree": 3
+          },
+          {
+            "id": "file_util.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/files/file_util.h",
+            "inDegree": 3
+          },
+          {
+            "id": "scoped_temp_dir.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/files/scoped_temp_dir.h",
+            "inDegree": 2
+          },
+          {
+            "id": "ref_counted.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/memory/ref_counted.h",
+            "inDegree": 3
+          },
+          {
+            "id": "run_loop.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/run_loop.h",
+            "inDegree": 2
+          },
+          {
+            "id": "task_environment.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/test/task_environment.h",
+            "inDegree": 2
+          },
+          {
+            "id": "gmock.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "testing/gmock/include/gmock/gmock.h",
+            "inDegree": 1
+          },
+          {
+            "id": "gtest.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "testing/gtest/include/gtest/gtest.h",
+            "inDegree": 2
+          },
+          {
+            "id": "optional",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "optional",
+            "inDegree": 2
+          },
+          {
+            "id": "ranges",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "ranges",
+            "inDegree": 1
+          },
+          {
+            "id": "sstream",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "sstream",
+            "inDegree": 1
+          },
+          {
+            "id": "json_reader.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/json/json_reader.h",
+            "inDegree": 1
+          },
+          {
+            "id": "string_number_conversions.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/strings/string_number_conversions.h",
+            "inDegree": 2
+          },
+          {
+            "id": "string_split.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/strings/string_split.h",
+            "inDegree": 1
+          },
+          {
+            "id": "string_util.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/strings/string_util.h",
+            "inDegree": 1
+          },
+          {
+            "id": "string",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "string",
+            "inDegree": 3
+          },
+          {
+            "id": "values.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/values.h",
+            "inDegree": 1
+          },
+          {
+            "id": "callback.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/functional/callback.h",
+            "inDegree": 2
+          },
+          {
+            "id": "check.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/check.h",
+            "inDegree": 1
+          },
+          {
+            "id": "bind.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/functional/bind.h",
+            "inDegree": 1
+          },
+          {
+            "id": "notreached.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/notreached.h",
+            "inDegree": 1
+          },
+          {
+            "id": "task_traits.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/task/task_traits.h",
+            "inDegree": 1
+          },
+          {
+            "id": "thread_pool.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/task/thread_pool.h",
+            "inDegree": 1
+          },
+          {
+            "id": "stddef.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "stddef.h",
+            "inDegree": 1
+          },
+          {
+            "id": "memory",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "memory",
+            "inDegree": 1
+          },
+          {
+            "id": "sequence_checker.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/sequence_checker.h",
+            "inDegree": 1
+          }
+        ],
+        "links": [
+          {
+            "source": "combining_upload_list.cc",
+            "target": "combining_upload_list.h"
+          },
+          {
+            "source": "combining_upload_list.cc",
+            "target": "algorithm"
+          },
+          {
+            "source": "combining_upload_list.cc",
+            "target": "iterator"
+          },
+          {
+            "source": "combining_upload_list.cc",
+            "target": "utility"
+          },
+          {
+            "source": "combining_upload_list.cc",
+            "target": "time.h"
+          },
+          {
+            "source": "combining_upload_list.h",
+            "target": "vector"
+          },
+          {
+            "source": "combining_upload_list.h",
+            "target": "upload_list.h"
+          },
+          {
+            "source": "combining_upload_list_unittest.cc",
+            "target": "combining_upload_list.h"
+          },
+          {
+            "source": "combining_upload_list_unittest.cc",
+            "target": "array"
+          },
+          {
+            "source": "combining_upload_list_unittest.cc",
+            "target": "file_path.h"
+          },
+          {
+            "source": "combining_upload_list_unittest.cc",
+            "target": "file_util.h"
+          },
+          {
+            "source": "combining_upload_list_unittest.cc",
+            "target": "scoped_temp_dir.h"
+          },
+          {
+            "source": "combining_upload_list_unittest.cc",
+            "target": "ref_counted.h"
+          },
+          {
+            "source": "combining_upload_list_unittest.cc",
+            "target": "run_loop.h"
+          },
+          {
+            "source": "combining_upload_list_unittest.cc",
+            "target": "task_environment.h"
+          },
+          {
+            "source": "combining_upload_list_unittest.cc",
+            "target": "time.h"
+          },
+          {
+            "source": "combining_upload_list_unittest.cc",
+            "target": "text_log_upload_list.h"
+          },
+          {
+            "source": "combining_upload_list_unittest.cc",
+            "target": "gmock.h"
+          },
+          {
+            "source": "combining_upload_list_unittest.cc",
+            "target": "gtest.h"
+          },
+          {
+            "source": "crash_upload_list.cc",
+            "target": "crash_upload_list.h"
+          },
+          {
+            "source": "text_log_upload_list.cc",
+            "target": "text_log_upload_list.h"
+          },
+          {
+            "source": "text_log_upload_list.cc",
+            "target": "algorithm"
+          },
+          {
+            "source": "text_log_upload_list.cc",
+            "target": "optional"
+          },
+          {
+            "source": "text_log_upload_list.cc",
+            "target": "ranges"
+          },
+          {
+            "source": "text_log_upload_list.cc",
+            "target": "sstream"
+          },
+          {
+            "source": "text_log_upload_list.cc",
+            "target": "utility"
+          },
+          {
+            "source": "text_log_upload_list.cc",
+            "target": "file_util.h"
+          },
+          {
+            "source": "text_log_upload_list.cc",
+            "target": "json_reader.h"
+          },
+          {
+            "source": "text_log_upload_list.cc",
+            "target": "string_number_conversions.h"
+          },
+          {
+            "source": "text_log_upload_list.cc",
+            "target": "string_split.h"
+          },
+          {
+            "source": "text_log_upload_list.cc",
+            "target": "string_util.h"
+          },
+          {
+            "source": "text_log_upload_list.cc",
+            "target": "time.h"
+          },
+          {
+            "source": "text_log_upload_list.h",
+            "target": "string"
+          },
+          {
+            "source": "text_log_upload_list.h",
+            "target": "vector"
+          },
+          {
+            "source": "text_log_upload_list.h",
+            "target": "file_path.h"
+          },
+          {
+            "source": "text_log_upload_list.h",
+            "target": "values.h"
+          },
+          {
+            "source": "text_log_upload_list.h",
+            "target": "upload_list.h"
+          },
+          {
+            "source": "text_log_upload_list_unittest.cc",
+            "target": "text_log_upload_list.h"
+          },
+          {
+            "source": "text_log_upload_list_unittest.cc",
+            "target": "string"
+          },
+          {
+            "source": "text_log_upload_list_unittest.cc",
+            "target": "file_path.h"
+          },
+          {
+            "source": "text_log_upload_list_unittest.cc",
+            "target": "file_util.h"
+          },
+          {
+            "source": "text_log_upload_list_unittest.cc",
+            "target": "scoped_temp_dir.h"
+          },
+          {
+            "source": "text_log_upload_list_unittest.cc",
+            "target": "callback.h"
+          },
+          {
+            "source": "text_log_upload_list_unittest.cc",
+            "target": "ref_counted.h"
+          },
+          {
+            "source": "text_log_upload_list_unittest.cc",
+            "target": "run_loop.h"
+          },
+          {
+            "source": "text_log_upload_list_unittest.cc",
+            "target": "string_number_conversions.h"
+          },
+          {
+            "source": "text_log_upload_list_unittest.cc",
+            "target": "task_environment.h"
+          },
+          {
+            "source": "text_log_upload_list_unittest.cc",
+            "target": "time.h"
+          },
+          {
+            "source": "text_log_upload_list_unittest.cc",
+            "target": "gtest.h"
+          },
+          {
+            "source": "upload_list.cc",
+            "target": "upload_list.h"
+          },
+          {
+            "source": "upload_list.cc",
+            "target": "algorithm"
+          },
+          {
+            "source": "upload_list.cc",
+            "target": "iterator"
+          },
+          {
+            "source": "upload_list.cc",
+            "target": "utility"
+          },
+          {
+            "source": "upload_list.cc",
+            "target": "check.h"
+          },
+          {
+            "source": "upload_list.cc",
+            "target": "bind.h"
+          },
+          {
+            "source": "upload_list.cc",
+            "target": "notreached.h"
+          },
+          {
+            "source": "upload_list.cc",
+            "target": "task_traits.h"
+          },
+          {
+            "source": "upload_list.cc",
+            "target": "thread_pool.h"
+          },
+          {
+            "source": "upload_list.h",
+            "target": "stddef.h"
+          },
+          {
+            "source": "upload_list.h",
+            "target": "memory"
+          },
+          {
+            "source": "upload_list.h",
+            "target": "optional"
+          },
+          {
+            "source": "upload_list.h",
+            "target": "string"
+          },
+          {
+            "source": "upload_list.h",
+            "target": "vector"
+          },
+          {
+            "source": "upload_list.h",
+            "target": "callback.h"
+          },
+          {
+            "source": "upload_list.h",
+            "target": "ref_counted.h"
+          },
+          {
+            "source": "upload_list.h",
+            "target": "sequence_checker.h"
+          },
+          {
+            "source": "upload_list.h",
+            "target": "time.h"
+          }
+        ],
+        "leafNodes": [
+          "combining_upload_list.cc",
+          "combining_upload_list_unittest.cc",
+          "crash_upload_list.cc",
+          "text_log_upload_list.cc",
+          "text_log_upload_list_unittest.cc",
+          "upload_list.cc"
+        ]
+      },
+      "subDirs": []
+    },
+    "components/url_deduplication": {
+      "graph": {
+        "nodes": [
+          {
+            "id": "deduplication_strategy.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/url_deduplication/deduplication_strategy.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "deduplication_strategy.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/url_deduplication/deduplication_strategy.h",
+            "inDegree": 4
+          },
+          {
+            "id": "docs_url_strip_handler.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/url_deduplication/docs_url_strip_handler.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "docs_url_strip_handler.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/url_deduplication/docs_url_strip_handler.h",
+            "inDegree": 2
+          },
+          {
+            "id": "docs_url_strip_handler_unittest.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/url_deduplication/docs_url_strip_handler_unittest.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "url_deduplication_helper.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/url_deduplication/url_deduplication_helper.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "url_deduplication_helper.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/url_deduplication/url_deduplication_helper.h",
+            "inDegree": 2
+          },
+          {
+            "id": "url_deduplication_helper_unittest.cc",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/url_deduplication/url_deduplication_helper_unittest.cc",
+            "inDegree": 0
+          },
+          {
+            "id": "url_strip_handler.h",
+            "group": 1,
+            "val": 10,
+            "isExternal": false,
+            "isSystem": false,
+            "fullPath": "components/url_deduplication/url_strip_handler.h",
+            "inDegree": 4
+          },
+          {
+            "id": "string",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "string",
+            "inDegree": 4
+          },
+          {
+            "id": "vector",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "vector",
+            "inDegree": 5
+          },
+          {
+            "id": "fixed_flat_set.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/containers/fixed_flat_set.h",
+            "inDegree": 1
+          },
+          {
+            "id": "lru_cache.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/containers/lru_cache.h",
+            "inDegree": 1
+          },
+          {
+            "id": "no_destructor.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/no_destructor.h",
+            "inDegree": 1
+          },
+          {
+            "id": "escape.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/strings/escape.h",
+            "inDegree": 1
+          },
+          {
+            "id": "string_util.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/strings/string_util.h",
+            "inDegree": 2
+          },
+          {
+            "id": "url_formatter.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "components/url_formatter/url_formatter.h",
+            "inDegree": 1
+          },
+          {
+            "id": "url_util.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "net/base/url_util.h",
+            "inDegree": 1
+          },
+          {
+            "id": "re2.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "third_party/re2/src/re2/re2.h",
+            "inDegree": 1
+          },
+          {
+            "id": "gurl.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "url/gurl.h",
+            "inDegree": 5
+          },
+          {
+            "id": "memory",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "memory",
+            "inDegree": 4
+          },
+          {
+            "id": "gtest.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "testing/gtest/include/gtest/gtest.h",
+            "inDegree": 2
+          },
+          {
+            "id": "string_view",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": true,
+            "fullPath": "string_view",
+            "inDegree": 1
+          },
+          {
+            "id": "strcat.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "base/strings/strcat.h",
+            "inDegree": 2
+          },
+          {
+            "id": "gmock.h",
+            "group": 2,
+            "val": 8,
+            "isExternal": true,
+            "isSystem": false,
+            "fullPath": "testing/gmock/include/gmock/gmock.h",
+            "inDegree": 1
+          }
+        ],
+        "links": [
+          {
+            "source": "deduplication_strategy.cc",
+            "target": "deduplication_strategy.h"
+          },
+          {
+            "source": "deduplication_strategy.h",
+            "target": "string"
+          },
+          {
+            "source": "deduplication_strategy.h",
+            "target": "vector"
+          },
+          {
+            "source": "docs_url_strip_handler.cc",
+            "target": "docs_url_strip_handler.h"
+          },
+          {
+            "source": "docs_url_strip_handler.cc",
+            "target": "string"
+          },
+          {
+            "source": "docs_url_strip_handler.cc",
+            "target": "vector"
+          },
+          {
+            "source": "docs_url_strip_handler.cc",
+            "target": "fixed_flat_set.h"
+          },
+          {
+            "source": "docs_url_strip_handler.cc",
+            "target": "lru_cache.h"
+          },
+          {
+            "source": "docs_url_strip_handler.cc",
+            "target": "no_destructor.h"
+          },
+          {
+            "source": "docs_url_strip_handler.cc",
+            "target": "escape.h"
+          },
+          {
+            "source": "docs_url_strip_handler.cc",
+            "target": "string_util.h"
+          },
+          {
+            "source": "docs_url_strip_handler.cc",
+            "target": "url_formatter.h"
+          },
+          {
+            "source": "docs_url_strip_handler.cc",
+            "target": "url_util.h"
+          },
+          {
+            "source": "docs_url_strip_handler.cc",
+            "target": "re2.h"
+          },
+          {
+            "source": "docs_url_strip_handler.cc",
+            "target": "gurl.h"
+          },
+          {
+            "source": "docs_url_strip_handler.h",
+            "target": "url_strip_handler.h"
+          },
+          {
+            "source": "docs_url_strip_handler.h",
+            "target": "gurl.h"
+          },
+          {
+            "source": "docs_url_strip_handler_unittest.cc",
+            "target": "docs_url_strip_handler.h"
+          },
+          {
+            "source": "docs_url_strip_handler_unittest.cc",
+            "target": "memory"
+          },
+          {
+            "source": "docs_url_strip_handler_unittest.cc",
+            "target": "gtest.h"
+          },
+          {
+            "source": "docs_url_strip_handler_unittest.cc",
+            "target": "gurl.h"
+          },
+          {
+            "source": "url_deduplication_helper.cc",
+            "target": "url_deduplication_helper.h"
+          },
+          {
+            "source": "url_deduplication_helper.cc",
+            "target": "memory"
+          },
+          {
+            "source": "url_deduplication_helper.cc",
+            "target": "string"
+          },
+          {
+            "source": "url_deduplication_helper.cc",
+            "target": "string_view"
+          },
+          {
+            "source": "url_deduplication_helper.cc",
+            "target": "vector"
+          },
+          {
+            "source": "url_deduplication_helper.cc",
+            "target": "strcat.h"
+          },
+          {
+            "source": "url_deduplication_helper.cc",
+            "target": "string_util.h"
+          },
+          {
+            "source": "url_deduplication_helper.cc",
+            "target": "deduplication_strategy.h"
+          },
+          {
+            "source": "url_deduplication_helper.cc",
+            "target": "url_strip_handler.h"
+          },
+          {
+            "source": "url_deduplication_helper.cc",
+            "target": "gurl.h"
+          },
+          {
+            "source": "url_deduplication_helper.h",
+            "target": "memory"
+          },
+          {
+            "source": "url_deduplication_helper.h",
+            "target": "string"
+          },
+          {
+            "source": "url_deduplication_helper.h",
+            "target": "vector"
+          },
+          {
+            "source": "url_deduplication_helper.h",
+            "target": "deduplication_strategy.h"
+          },
+          {
+            "source": "url_deduplication_helper.h",
+            "target": "url_strip_handler.h"
+          },
+          {
+            "source": "url_deduplication_helper_unittest.cc",
+            "target": "url_deduplication_helper.h"
+          },
+          {
+            "source": "url_deduplication_helper_unittest.cc",
+            "target": "memory"
+          },
+          {
+            "source": "url_deduplication_helper_unittest.cc",
+            "target": "vector"
+          },
+          {
+            "source": "url_deduplication_helper_unittest.cc",
+            "target": "strcat.h"
+          },
+          {
+            "source": "url_deduplication_helper_unittest.cc",
+            "target": "deduplication_strategy.h"
+          },
+          {
+            "source": "url_deduplication_helper_unittest.cc",
+            "target": "url_strip_handler.h"
+          },
+          {
+            "source": "url_deduplication_helper_unittest.cc",
+            "target": "gmock.h"
+          },
+          {
+            "source": "url_deduplication_helper_unittest.cc",
+            "target": "gtest.h"
+          },
+          {
+            "source": "url_deduplication_helper_unittest.cc",
+            "target": "gurl.h"
+          }
+        ],
+        "leafNodes": [
+          "deduplication_strategy.cc",
+          "docs_url_strip_handler.cc",
+          "docs_url_strip_handler_unittest.cc",
+          "url_deduplication_helper.cc",
+          "url_deduplication_helper_unittest.cc"
+        ]
+      },
+      "subDirs": []
+    }
+  }
 }
